@@ -17,7 +17,7 @@ Outside of school I enjoy playing golf (a highlight was meeting [Jim Nantz][arti
 
 <div align="left">
 
-<a href="https://www.linkedin.com/in/william-z-liu/"><img src="https://img.shields.io/badge/LinkedIn-8C1515?style=for-the-badge" alt="LinkedIn" /></a>
+<a href="https://www.linkedin.com/in/williamzzliu/"><img src="https://img.shields.io/badge/LinkedIn-8C1515?style=for-the-badge" alt="LinkedIn" /></a>
 <img src="https://hits.sh/github.com/williamzliu.svg?style=for-the-badge&label=profile%20views&color=8C1515" alt="Profile views" />
 
 </div>
@@ -27,11 +27,11 @@ Outside of school I enjoy playing golf (a highlight was meeting [Jim Nantz][arti
 [wisdom]: https://www.wisdom.ai
 [amazon]: https://www.amazon.com
 [kp]: https://www.kleinerperkins.com/fellows/
-[bcv]: https://baincapitalventures.com/insight/application-open-now-the-2026-bcv-labs-summer-fellowship/
+[bcv]: https://baincapitalventures.com/labs/
 [email]: mailto:wzliu@stanford.edu
 [cssc]: https://cs.stanford.edu/student-council
 [semi]: https://semiclub.stanford.edu
 [golf]: https://instagram.com/stanfordgolfclub
 [article]: https://www.golfdigest.com/story/jim-nantz-being-named-honorary-chairman-first-tee-after-two-us-presidents-humbling
 [firsttee]: https://firsttee.org/
-[photos]: https://williamzonglinliu.com
+[photos]: https://wzliu.com
